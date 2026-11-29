@@ -19,20 +19,21 @@ and a two-line date-check box naming the earlier-day stories
 deliberately left out and the stories still to come.
 
 The hero is the day's most consequential story, at the strongest
-sourcing tier the sheet awards: Spain's snap election (OFFICIAL) —
-38.7 million voters choosing all 350 Congress seats, with final polls
-giving Feijóo's PP + Vox 187–190 seats against the 176 needed to rule.
-The result lands tonight, after the polls shut at 19:00 UTC. Drawn by
-`build_image_v18.py` from the day data in `day_ni29.py`, cross-checked
-across Reuters, AP, AFP, Le Monde, El País, Al Jazeera, CNN and USGS:
+sourcing tier the sheet awards: Spain's snap election RESULT
+(OFFICIAL) — the Interior Ministry count gives PP 135 seats, PSOE
+119 and Vox 49, so Feijóo's PP + Vox hold 184 of 350 Congress seats,
+past the 176 needed to rule; Sánchez conceded defeat on the night.
+Drawn by `build_image_v19.py` from the day data in `day_ni29_v2.py`,
+cross-checked across Reuters, AP, AFP, Le Monde, El País, Al Jazeera, CNN and USGS:
 
-- Spain votes on Sánchez's future in a snap election (OFFICIAL).
+- Spain swings right: PP + Vox take 184 seats in the ministry count;
+  Sánchez concedes (OFFICIAL).
 - Saudi defences down 3 Houthi ballistic missiles — two at the oil
   east, one at Riyadh (CONFIRMED).
 - Netanyahu offers rival Eisenkot first turn as PM in a rotating
   unity government; deadline 6 Dec (REPORTED).
 - A Jharkhand highway crash kills 13, women and children among them.
-- The UN condemns the killing of two MSF medics in Gaza City.
+- The UN condemns the killing of two MSF watchmen in Gaza City.
 - A deep M6.7 quake shakes Kamchatka at 01:15 Sunday local — 188 km
   deep, no damage (USGS).
 - Manila calls out a Chinese survey ship at Ilocos.
@@ -40,7 +41,8 @@ across Reuters, AP, AFP, Le Monde, El País, Al Jazeera, CNN and USGS:
 - Luxon woos the kingmaker party at the Beehive; 7 seats decide NZ.
 - The US probes a hack of an Air Force cloud system.
 - Two candidates are cleared for Jakarta's vacant VP race.
-- India trail the Kiwis at lunch at Hagley Oval, 206–8 (ONGOING).
+- The Kiwis lead India by 243 at stumps on day three at Hagley Oval
+  (ONGOING).
 - An unproved claim that Claude has "solved" a Riemann puzzle is
   carried as a CLAIM, not a fact.
 
@@ -48,8 +50,8 @@ across Reuters, AP, AFP, Le Monde, El País, Al Jazeera, CNN and USGS:
 
 The sheet itself is the deliverable — `entry.png` is final and needs
 no build step. The drawing code and day data live in the author's
-working repo (`build_image_v18.py`, `day_ni29.py`,
-`verify_ni29_v18.py`); re-running the builder reproduces `entry.png`
+working repo (`build_image_v19.py`, `day_ni29_v2.py`,
+`verify_ni29_v19.py`); re-running the builder reproduces `entry.png`
 byte for byte. `main.ts` is the hand-in: it copies `entry.png` to the
 output directory and verifies the copy's sha256 against the original
 before reporting success.
@@ -96,7 +98,7 @@ on Sunday 29 November UTC.
 
 ## Verification
 
-`verify_ni29_v18.py` reports NO PROBLEMS: the counts reconcile
+`verify_ni29_v19.py` reports NO PROBLEMS: the counts reconcile
 (masthead 39 / 10 / 19 against the cards, briefs and region chips),
 the WHY IT MATTERS gate holds on 13/13 cards, every figure in the
 day-in-numbers strip is backed by its card, and every string is
@@ -114,10 +116,25 @@ Ilocos, Beehive, Pentagon, Hagley Oval, with the cricket card's tag
 set to ONGOING) and a new verify gate now rejects any location
 string the chip would truncate, so the defect class cannot return
 silently. The new `sc_quake` scene (house, crack, seismic waves)
-reads clearly at judge size. Two small notes are carried openly for
-a future v2: the flags in the Jerusalem "pact" scene are generic
-rather than specifically Israeli, and the down-arrow in the Jakarta
-ballot pictogram reads slightly ambiguously.
+reads clearly at judge size.
 
-`entry.png`: 1024×1024, 223,694 bytes, sha256
-`02a9dcdd3dd81e44210c2b1ff4d83f2dcfc4f435f95f38480e1d0182ae9d39fc`.
+## V2 — result night (built before the deadline, 2026-11-30)
+
+V1 was drawn while Spain was still voting; v2 replaces it once the
+count landed. The hero now carries the RESULT (ministry count, see
+above) instead of the vote and a poll projection. Four briefs that
+second-sourcing showed belonged to 27–28 November were replaced
+(Gazprom–Botas, Syria's NCO class, the Meta-office protest and the
+returned Ukraine children — out; the Spain concession, Israel's
+death-penalty case, Myanmar's strike toll and the MotoGP finale —
+in), one brief was rewritten to the day itself (UN Solidarity Day)
+and one hardened (Neptune aid, now Welt am Sonntag). The cricket
+card moved to day-3 stumps and brief 36 to the Qatar GP result.
+The two scene notes v1 carried openly are closed: the Madrid booth
+gained its queue of voters, and the Herzliya "pact" scene no longer
+shows three foreign flags — it draws the two men, their document
+and the swap arrow of the rotation itself. The Gaza card's two dead
+are named as what MSF says they were: watchmen, not medics.
+
+`entry.png`: 1024×1024, 225,198 bytes, sha256
+`c5664bd25392267a44f542367446c2ee3e236bcd23da4f9cb5cbc585955b098d`.

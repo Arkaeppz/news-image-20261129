@@ -29,13 +29,13 @@
 // M6.7 struck 01:15 SUNDAY local time (13:15 UTC Sat) and its card
 // says so; the Saudi intercepts were early Sunday local in Riyadh.
 // The hero is the day's most consequential story at the sheet's
-// strongest tier: Spain's snap election, OFFICIAL — 38.7m voters, all
-// 350 Congress seats, final polls giving PP + Vox 187–190 against the
-// 176 needed to rule.
+// strongest tier: Spain's snap election RESULT, OFFICIAL — the
+// Interior Ministry count gives PP 135, PSOE 119, Vox 49: PP + Vox
+// 184 seats, past the 176 needed to rule; Sánchez conceded.
 //
-// Verification: verify_ni29_v18.py reports NO PROBLEMS (every string
+// Verification: verify_ni29_v19.py reports NO PROBLEMS (every string
 // measured in the fonts the renderer actually uses), two consecutive
-// renders are byte-identical (sha256 02a9dcdd…), and every card was
+// renders are byte-identical (sha256 c5664bd2…), and every card was
 // crop-checked at 2× — a pass that caught five location names clipped
 // by their tag chips (KAMCHATK, ILOCOS NO, WELLINGTO, WASHINGTO,
 // CHRISTCHU), all fixed before this file was written.
