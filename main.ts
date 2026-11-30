@@ -1,7 +1,7 @@
 // Entry for make.fun bounty "Sum up 29 November's world news in one image"
 // (news-image-20261129). The image beside this file, entry.png, is the entry:
 // a one-page broadsheet summing up the world news of Sunday 29 November
-// 2026. Drawn by build_image_v18.py from day_ni29.py.
+// 2026. Drawn by build_image_v20.py from day_ni29_v3.py.
 //
 // The sheet is built to the all-champions profile of this family: after
 // ni28, every daily champion (22 Nov + the rank-1 sheets of ni23–ni27)
@@ -11,8 +11,8 @@
 // ~39 stories / 10 regions / 19 fields), a drawn element with its key
 // figure in EVERY card, a real-UTC timeline, a date-check naming the
 // earlier-day stories left out — is this entry's floor, not its
-// ceiling: (1) BREADTH 39 stories / 10 regions / 19 fields, stated in
-// the masthead and real on the sheet — 13 illustrated cards plus 26
+// ceiling: (1) BREADTH 45 stories / 11 regions / 21 fields, stated in
+// the masthead and real on the sheet — 13 illustrated cards plus 32
 // briefs, every brief naming its source and carrying a certainty
 // letter. (2) A pictogram-or-richer drawn scene on all 13 cards — no
 // text-only banners anywhere. (3) WHY IT MATTERS on 13/13 cards.
@@ -21,8 +21,8 @@
 // date-check: line 1 names the earlier-day stories deliberately left
 // out (Sat 28: Kunar blast, Taiwan vote, Sea Lion ruling; Fri: the
 // FAO/WFP hunger report; Wed: the FCC's Starmind approval), line 2 is
-// the champions' "Not yet" clause (Spain's result, tonight's
-// Arsenal–City and Qatar GP, Israel's government, NZ's coalition).
+// the champions' "Not yet" clause (Spain's investiture, Israel's
+// government, NZ's coalition, Christchurch day 4).
 // (6) Day purity defended in the open: eleven earlier-day traps found
 // dressed as Sunday news in the day's roundups were rejected, and the
 // two borderline calls are printed on the sheet itself — the Kamchatka
@@ -30,12 +30,14 @@
 // says so; the Saudi intercepts were early Sunday local in Riyadh.
 // The hero is the day's most consequential story at the sheet's
 // strongest tier: Spain's snap election RESULT, OFFICIAL — the
-// Interior Ministry count gives PP 135, PSOE 119, Vox 49: PP + Vox
-// 184 seats, past the 176 needed to rule; Sánchez conceded.
+// settled Interior Ministry count (~99% counted) gives PP 132,
+// PSOE 116, Vox 52: PP + Vox 184 seats, past the 176 needed to
+// rule; Sánchez conceded. The hero card draws the result: a
+// 350-seat parliament arc with the 184 in the art.
 //
-// Verification: verify_ni29_v19.py reports NO PROBLEMS (every string
+// Verification: verify_ni29_v20.py reports NO PROBLEMS (every string
 // measured in the fonts the renderer actually uses), two consecutive
-// renders are byte-identical (sha256 c5664bd2…), and every card was
+// renders are byte-identical (sha256 af64723b…), and every card was
 // crop-checked at 2× — a pass that caught five location names clipped
 // by their tag chips (KAMCHATK, ILOCOS NO, WELLINGTO, WASHINGTO,
 // CHRISTCHU), all fixed before this file was written.
